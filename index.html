@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarocUp - Inspirer, Connecter, Innover | 19-20 Décembre 2025, Rabat</title>
+    <meta name="description" content="MarocUp est un événement dédié aux startups early-stage fondées par des Marocains. Rejoignez-nous pour 2 jours d'accélération intensive avec mentoring personnalisé, concours de pitch & récompense et networking.">
+    <meta name="keywords" content="startup Morocco, early-stage, Moroccan diaspora, pitch competition, mentoring, Rabat, entrepreneurship">
+    
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="assets/js/translations.js?v=3"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MarocUp</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À propos</a></li>
+                <li><a href="program.html" class="nav-link" data-translate="nav-program">Programme</a></li>
+                <li><a href="apply.html" class="nav-link" data-translate="nav-apply">Candidater</a></li>
+                <li><a href="mentors.html" class="nav-link" data-translate="nav-mentors">Mentors & Jury</a></li>
+                <li><a href="info.html" class="nav-link" data-translate="nav-info">Infos pratiques</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="language-btn active" data-lang="fr" onclick="switchLanguage('fr')">🇫🇷</button>
+                <button class="language-btn" data-lang="en" onclick="switchLanguage('en')">🇬🇧</button>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <h1>MarocUp</h1>
+                </div>
+                <h2 class="hero-tagline" data-translate="hero-tagline">Inspirer, Connecter, Innover</h2>
+                <p class="hero-date" data-translate="hero-date">19 & 20 Décembre 2025, Rabat</p>
+                <div class="hero-cta">
+                    <a href="apply.html" class="btn btn-primary" data-translate="hero-cta">Candidater maintenant</a>
+                </div>
+                <p class="hero-description" data-translate="hero-description">
+                    Deux journées d'accélération intenses pour les startups early-stage fondées par des Marocains : 20 mentors, un concours de pitch & récompense, un jury prestigieux et une conférence inspirante.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-translate="feature-mentoring-title">Mentoring Personnalisé</h3>
+                    <p data-translate="feature-mentoring-desc">Sessions individuelles avec des experts du secteur pour accélérer votre croissance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3 data-translate="feature-pitch-title">Concours de Pitch & Récompense</h3>
+                    <p data-translate="feature-pitch-desc">Présentez votre startup devant un jury d'experts et gagnez des prix</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 data-translate="feature-networking-title">Networking & Conférence</h3>
+                    <p data-translate="feature-networking-desc">Connectez-vous avec l'écosystème entrepreneurial marocain</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="cta-title">Prêt à accélérer votre startup ?</h2>
+                <p data-translate="cta-description">Rejoignez MarocUp et donnez un coup d'accélérateur à votre projet entrepreneurial</p>
+                <a href="apply.html" class="btn btn-primary btn-large" data-translate="cta-button">Candidater maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MarocUp</h3>
+                    <p data-translate="footer-tagline">Inspirer, Connecter, Innover</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-contact">Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@marocup.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rabat, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-follow">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MarocUp. <span data-translate="footer-copyright">Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Netlify redirects file
+# This ensures all assets are served correctly
+
+# Serve images with proper headers
+/assets/img/* /assets/img/:splat 200
+
+# Handle any missing files
+/* /index.html 200

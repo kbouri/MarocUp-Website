@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="mentors-page-title">Mentors & Jury - MarocUp | Experts et Professionnels</title>
+    <meta name="description" content="Découvrez notre équipe de mentors et membres du jury pour MarocUp 2025. Experts en tech, business, finance et plus encore." data-translate="mentors-page-description">
+    
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="assets/js/translations.js?v=3"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MarocUp</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À propos</a></li>
+                <li><a href="program.html" class="nav-link" data-translate="nav-program">Programme</a></li>
+                <li><a href="apply.html" class="nav-link" data-translate="nav-apply">Candidater</a></li>
+                <li><a href="mentors.html" class="nav-link active" data-translate="nav-mentors">Mentors & Jury</a></li>
+                <li><a href="info.html" class="nav-link" data-translate="nav-info">Infos pratiques</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="language-btn active" data-lang="fr" onclick="switchLanguage('fr')">🇫🇷</button>
+                <button class="language-btn" data-lang="en" onclick="switchLanguage('en')">🇬🇧</button>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="mentors-title">Mentors & Jury MarocUp 2025</h1>
+            <p class="lead" data-translate="mentors-subtitle">Une équipe d'experts pour vous accompagner vers le succès</p>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-controls">
+                <h3 data-translate="mentors-filter-title">Filtrer par expertise :</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all" data-translate="mentors-filter-all">Tous</button>
+                    <button class="filter-btn" data-filter="tech" data-translate="mentors-filter-tech">Tech</button>
+                    <button class="filter-btn" data-filter="product" data-translate="mentors-filter-product">Product</button>
+                    <button class="filter-btn" data-filter="business" data-translate="mentors-filter-business">Business</button>
+                    <button class="filter-btn" data-filter="finance" data-translate="mentors-filter-finance">Finance</button>
+                    <button class="filter-btn" data-filter="marketing" data-translate="mentors-filter-marketing">Marketing</button>
+                    <button class="filter-btn" data-filter="legal" data-translate="mentors-filter-legal">Legal</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="mentors-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="mentors-day1-title">Mentors - Jour 1</h2>
+            <p class="section-subtitle" data-translate="mentors-day1-subtitle">Sessions de mentoring individuelles le 19 décembre</p>
+            
+            <div class="mentors-grid">
+                <div class="mentor-card" data-expertise="tech,product">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor1-name">Oumaima El Khatib</h3>
+                        <p class="mentor-role" data-translate="mentor1-role">Head of Product @ [Startup]</p>
+                        <p class="mentor-expertise" data-translate="mentor1-expertise">Expertise : Product, UX, Growth</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Tech</span>
+                            <span class="tag">Product</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentor-card" data-expertise="tech,ai">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor2-name">Adam Benaïssa</h3>
+                        <p class="mentor-role" data-translate="mentor2-role">CTO @ [Startup X]</p>
+                        <p class="mentor-expertise" data-translate="mentor2-expertise">Expertise : Technical Architecture, MVP, AI</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Tech</span>
+                            <span class="tag">AI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentor-card" data-expertise="business,finance">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor3-name">Sarah Benjelloun</h3>
+                        <p class="mentor-role" data-translate="mentor3-role">Investment Manager @ [VC Fund]</p>
+                        <p class="mentor-expertise" data-translate="mentor3-expertise">Expertise : Fundraising, Business Strategy, Financial Planning</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Business</span>
+                            <span class="tag">Finance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentor-card" data-expertise="marketing,business">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor4-name">Karim Tazi</h3>
+                        <p class="mentor-role" data-translate="mentor4-role">CMO @ [Scale-up]</p>
+                        <p class="mentor-expertise" data-translate="mentor4-expertise">Expertise : Digital Marketing, Brand Strategy, Customer Acquisition</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Marketing</span>
+                            <span class="tag">Business</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentor-card" data-expertise="legal,business">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor5-name">Leila Mansouri</h3>
+                        <p class="mentor-role" data-translate="mentor5-role">Legal Counsel @ [Tech Company]</p>
+                        <p class="mentor-expertise" data-translate="mentor5-expertise">Expertise : Startup Law, IP Protection, Corporate Structure</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Legal</span>
+                            <span class="tag">Business</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentor-card" data-expertise="tech,product">
+                    <div class="mentor-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="mentor-info">
+                        <h3 data-translate="mentor6-name">Youssef Alami</h3>
+                        <p class="mentor-role" data-translate="mentor6-role">VP Engineering @ [Unicorn]</p>
+                        <p class="mentor-expertise" data-translate="mentor6-expertise">Expertise : Engineering Leadership, Scalability, Team Building</p>
+                        <div class="mentor-tags">
+                            <span class="tag">Tech</span>
+                            <span class="tag">Product</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jury Section -->
+    <section class="jury-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="jury-day2-title">Jury - Jour 2</h2>
+            <p class="section-subtitle" data-translate="jury-day2-subtitle">Évaluation des startups lors du concours de pitch le 20 décembre</p>
+            
+            <div class="jury-grid">
+                <div class="jury-card" data-expertise="finance,business">
+                    <div class="jury-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="jury-info">
+                        <h3 data-translate="jury1-name">Dr. Amina Benjelloun</h3>
+                        <p class="jury-role" data-translate="jury1-role">Managing Partner @ [Investment Fund]</p>
+                        <p class="jury-expertise" data-translate="jury1-expertise">Expertise : Venture Capital, Investment Strategy, Portfolio Management</p>
+                        <div class="jury-tags">
+                            <span class="tag">Finance</span>
+                            <span class="tag">Business</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="jury-card" data-expertise="tech,business">
+                    <div class="jury-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="jury-info">
+                        <h3 data-translate="jury2-name">Hassan El Fassi</h3>
+                        <p class="jury-role" data-translate="jury2-role">CEO @ [Tech Company]</p>
+                        <p class="jury-expertise" data-translate="jury2-expertise">Expertise : Entrepreneurship, Business Development, Market Expansion</p>
+                        <div class="jury-tags">
+                            <span class="tag">Tech</span>
+                            <span class="tag">Business</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="jury-card" data-expertise="product,tech">
+                    <div class="jury-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="jury-info">
+                        <h3 data-translate="jury3-name">Nadia Berrada</h3>
+                        <p class="jury-role" data-translate="jury3-role">Product Director @ [Global Tech]</p>
+                        <p class="jury-expertise" data-translate="jury3-expertise">Expertise : Product Strategy, User Experience, Market Research</p>
+                        <div class="jury-tags">
+                            <span class="tag">Product</span>
+                            <span class="tag">Tech</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="mentors-cta-title">Prêt à être accompagné par ces experts ?</h2>
+                <p data-translate="mentors-cta-desc">Postulez maintenant pour bénéficier de leur expertise</p>
+                <a href="apply.html" class="btn btn-primary btn-large" data-translate="mentors-cta-button">Candidater maintenant</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MarocUp</h3>
+                    <p data-translate="footer-tagline">Inspirer, Connecter, Innover</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-contact">Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@marocup.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rabat, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-follow">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer-copyright">&copy; 2025 MarocUp. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

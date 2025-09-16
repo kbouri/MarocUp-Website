@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="apply-page-title">Candidater - MarocUp | Postulez pour participer</title>
+    <meta name="description" content="Postulez maintenant pour participer à MarocUp 2025. Formulaire de candidature pour startups early-stage fondées par des Marocains." data-translate="apply-page-description">
+    
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="assets/js/translations.js?v=4"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>MarocUp</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link" data-translate="nav-home">Accueil</a></li>
+                <li><a href="about.html" class="nav-link" data-translate="nav-about">À propos</a></li>
+                <li><a href="program.html" class="nav-link" data-translate="nav-program">Programme</a></li>
+                <li><a href="apply.html" class="nav-link active" data-translate="nav-apply">Candidater</a></li>
+                <li><a href="mentors.html" class="nav-link" data-translate="nav-mentors">Mentors & Jury</a></li>
+                <li><a href="info.html" class="nav-link" data-translate="nav-info">Infos pratiques</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="language-btn active" data-lang="fr" onclick="switchLanguage('fr')">🇫🇷</button>
+                <button class="language-btn" data-lang="en" onclick="switchLanguage('en')">🇬🇧</button>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-translate="apply-title">Candidater à MarocUp 2025</h1>
+            <p class="lead" data-translate="apply-subtitle">Rejoignez l'aventure et accélérez votre startup</p>
+        </div>
+    </section>
+
+    <!-- Call for Applications -->
+    <section class="call-section">
+        <div class="container">
+            <div class="call-box">
+                <div class="call-icon">
+                    <i class="fas fa-bullhorn"></i>
+                </div>
+                <div class="call-content">
+                    <h2 data-translate="apply-call-title">📢 Appel à Candidatures</h2>
+                    <p class="deadline" data-translate="apply-deadline">Date limite : <strong>15 Novembre 2025</strong> à minuit</p>
+                    <p data-translate="apply-call-desc">Êtes-vous une startup early-stage fondée par un Marocain (vivant au Maroc ou à l'étranger) ? Postulez maintenant pour une expérience d'accélération unique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eligibility Section -->
+    <section class="eligibility-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="apply-eligibility-title">Critères d'Éligibilité</h2>
+            <div class="eligibility-grid">
+                <div class="eligibility-item">
+                    <div class="eligibility-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3 data-translate="apply-eligibility1-title">Fondateur Marocain</h3>
+                    <p data-translate="apply-eligibility1-desc">Au moins un fondateur de nationalité marocaine (au Maroc ou à l'étranger)</p>
+                </div>
+                <div class="eligibility-item">
+                    <div class="eligibility-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 data-translate="apply-eligibility2-title">Early-Stage</h3>
+                    <p data-translate="apply-eligibility2-desc">Idée, pre-MVP ou MVP - toutes les étapes du développement précoce</p>
+                </div>
+                <div class="eligibility-item">
+                    <div class="eligibility-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 data-translate="apply-eligibility3-title">Tous Secteurs</h3>
+                    <p data-translate="apply-eligibility3-desc">Fintech, Edtech, Healthtech, SaaS, AI, Deeptech, Foodtech, Climate, etc.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="form-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="apply-form-title">Formulaire de Candidature</h2>
+            <form id="application-form" class="application-form" name="application" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+                <div style="display: none;">
+                    <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                </div>
+                <div class="form-group">
+                    <label for="startup-name" data-translate="apply-field-startup">Nom de la Startup *</label>
+                    <input type="text" id="startup-name" name="startup-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="founders" data-translate="apply-field-founders">Nom(s) du/des Fondateur(s) *</label>
+                    <input type="text" id="founders" name="founders" placeholder="Prénom NOM, Prénom NOM..." data-translate="apply-placeholder-founders" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" data-translate="apply-field-email">Adresse Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="pitch-description" data-translate="apply-field-pitch">Pitch Court (max 500 caractères) *</label>
+                    <textarea id="pitch-description" name="pitch-description" rows="4" maxlength="500" placeholder="Décrivez votre startup en quelques mots..." data-translate="apply-placeholder-pitch" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="sector" data-translate="apply-field-sector">Secteur d'Activité *</label>
+                    <select id="sector" name="sector" required>
+                        <option value="" data-translate="apply-select-sector">Sélectionnez un secteur</option>
+                        <option value="fintech">Fintech</option>
+                        <option value="edtech">Edtech</option>
+                        <option value="healthtech">Healthtech</option>
+                        <option value="legaltech">Legaltech</option>
+                        <option value="saas">SaaS</option>
+                        <option value="ai">Intelligence Artificielle</option>
+                        <option value="deeptech">Deeptech</option>
+                        <option value="foodtech">Foodtech</option>
+                        <option value="climate">Climate Tech</option>
+                        <option value="mobility">Mobilité</option>
+                        <option value="social-impact">Impact Social</option>
+                        <option value="marketplace">Marketplace</option>
+                        <option value="ecommerce">E-commerce</option>
+                        <option value="other">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="prototype-link" data-translate="apply-field-prototype">Lien Prototype/Démo (optionnel)</label>
+                    <input type="url" id="prototype-link" name="prototype-link" placeholder="https://..." data-translate="apply-placeholder-prototype">
+                </div>
+
+                <div class="form-group">
+                    <label for="pitch-deck" data-translate="apply-field-pitchdeck">Pitch Deck (PDF, max 10MB) *</label>
+                    <div class="file-upload">
+                        <input type="file" id="pitch-deck" name="pitch-deck" accept=".pdf" required>
+                        <label for="pitch-deck" class="file-label">
+                            <i class="fas fa-upload"></i>
+                            <span data-translate="apply-file-choose">Choisir un fichier</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="video-link" data-translate="apply-field-video">Lien Vidéo (optionnel)</label>
+                    <input type="url" id="video-link" name="video-link" placeholder="YouTube, Vimeo, etc." data-translate="apply-placeholder-video">
+                </div>
+
+                <div class="form-group">
+                    <label for="country" data-translate="apply-field-country">Pays de Résidence du Fondateur Marocain *</label>
+                    <select id="country" name="country" required>
+                        <option value="" data-translate="apply-select-country">Sélectionnez un pays</option>
+                        <option value="morocco">Maroc</option>
+                        <option value="france">France</option>
+                        <option value="canada">Canada</option>
+                        <option value="belgium">Belgique</option>
+                        <option value="netherlands">Pays-Bas</option>
+                        <option value="germany">Allemagne</option>
+                        <option value="uk">Royaume-Uni</option>
+                        <option value="usa">États-Unis</option>
+                        <option value="uae">Émirats Arabes Unis</option>
+                        <option value="other">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="additional-info" data-translate="apply-field-additional">Informations Complémentaires (optionnel)</label>
+                    <textarea id="additional-info" name="additional-info" rows="3" placeholder="Tout autre élément que vous souhaitez partager..." data-translate="apply-placeholder-additional"></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="terms" required>
+                        <span class="checkmark"></span>
+                        <span data-translate="apply-terms">J'accepte les <a href="#" target="_blank">conditions d'utilisation</a> et la <a href="#" target="_blank">politique de confidentialité</a> *</span>
+                    </label>
+                </div>
+
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fas fa-paper-plane"></i>
+                        <span data-translate="apply-submit">Envoyer ma Candidature</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-translate="apply-cta-title">Questions sur le processus de candidature ?</h2>
+                <p data-translate="apply-cta-desc">Notre équipe est là pour vous accompagner</p>
+                <a href="mailto:contact@marocup.com" class="btn btn-primary btn-large" data-translate="apply-cta-button">Nous Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MarocUp</h3>
+                    <p data-translate="footer-tagline">Inspirer, Connecter, Innover</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-contact">Contact</h4>
+                    <p><i class="fas fa-envelope"></i> contact@marocup.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rabat, Maroc</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footer-follow">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer-copyright">&copy; 2025 MarocUp. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
